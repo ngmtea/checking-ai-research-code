@@ -1,0 +1,47 @@
+section,row,all,research_group,same_supervisor,other_groups
+Key indicators,Used at least one AI tool in the last four weeks,50,9,10,31
+Key indicators,AI wrote or edited at least half of recent code,40,9,5,26
+Key indicators,Uses code written by AI (base for the next four rows),50,9,10,31
+Key indicators,... checks it with tests that the AI wrote,32,6,6,20
+Key indicators,... writes own tests or compares with an independent result,18,2,4,12
+Key indicators,... does neither of these two,32,7,6,19
+Key indicators,... usually uses it without further checks,6,1,1,4
+Key indicators,Found wrong results at least once in code that ran and looked correct,41,7,9,25
+Key indicators,Someone else always looks at the code before results are used,13,2,3,8
+Key indicators,Someone else rarely or never looks at the code,17,5,2,10
+Key indicators,Described one incident in free text (question 5),17,3,2,12
+Question 1. AI tools used in the last four weeks,Claude,37,5,7,25
+Question 1. AI tools used in the last four weeks,ChatGPT,28,5,8,15
+Question 1. AI tools used in the last four weeks,Gemini,27,3,5,19
+Question 1. AI tools used in the last four weeks,GitHub Copilot,5,0,2,3
+Question 1. AI tools used in the last four weeks,Cursor,2,0,0,2
+Question 1. AI tools used in the last four weeks,No tool,1,0,1,0
+Question 1. AI tools used in the last four weeks,Other (free text),1,1,0,0
+Question 2. Share of recent project code written or edited by AI,None,1,0,1,0
+Question 2. Share of recent project code written or edited by AI,Under 25%,3,0,1,2
+Question 2. Share of recent project code written or edited by AI,25% to 50%,4,0,3,1
+Question 2. Share of recent project code written or edited by AI,50% to 75%,14,3,3,8
+Question 2. Share of recent project code written or edited by AI,Over 75%,26,6,2,18
+Question 2. Share of recent project code written or edited by AI,Cannot estimate,3,0,1,2
+Question 3. What respondents usually do before using code written by AI,Run it on a few inputs,33,6,6,21
+Question 3. What respondents usually do before using code written by AI,Ask the AI to write tests and run them,32,6,6,20
+Question 3. What respondents usually do before using code written by AI,Read all of the code,24,6,8,10
+Question 3. What respondents usually do before using code written by AI,"Compare with a hand calculation, published test vectors or another implementation",15,2,3,10
+Question 3. What respondents usually do before using code written by AI,Write my own tests,7,0,1,6
+Question 3. What respondents usually do before using code written by AI,Ask someone else to look,6,2,0,4
+Question 3. What respondents usually do before using code written by AI,Usually use it without further checks,6,1,1,4
+Question 3. What respondents usually do before using code written by AI,I do not use code written by AI,1,0,1,0
+Question 3. What respondents usually do before using code written by AI,Other (free text),6,2,1,3
+"Question 4. Code written by AI ran and looked correct, and the result was later found to be wrong",Never,6,0,1,5
+"Question 4. Code written by AI ran and looked correct, and the result was later found to be wrong",1 to 2 times,16,5,3,8
+"Question 4. Code written by AI ran and looked correct, and the result was later found to be wrong",3 times or more,25,2,6,17
+"Question 4. Code written by AI ran and looked correct, and the result was later found to be wrong",Not sure,3,2,0,1
+"Question 4. Code written by AI ran and looked correct, and the result was later found to be wrong",I do not use code written by AI,1,0,1,0
+Question 6. A supervisor or someone else looks at the code before results are used,Always,13,2,3,8
+Question 6. A supervisor or someone else looks at the code before results are used,Sometimes,20,2,6,12
+Question 6. A supervisor or someone else looks at the code before results are used,Rarely,12,3,2,7
+Question 6. A supervisor or someone else looks at the code before results are used,Never,5,2,0,3
+Question 6. A supervisor or someone else looks at the code before results are used,No results have been used yet,1,0,0,1
+Question 8. Would join a free short course of eight sessions on checking code written by AI,Yes,15,4,2,9
+Question 8. Would join a free short course of eight sessions on checking code written by AI,Maybe,35,5,9,21
+Question 8. Would join a free short course of eight sessions on checking code written by AI,No,1,0,0,1
