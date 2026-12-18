@@ -25,7 +25,7 @@ Dành cho người hướng dẫn. Dùng trước khi một kết quả từ cod
 - Kết quả trông hợp lý.
 - Trợ lý nói rằng code đúng.
 
-Trong khảo sát tháng 12/2026 của chúng tôi, 32 trong 50 sinh viên có dùng code do AI viết cho biết họ kiểm tra bằng test do trợ lý viết, và 7 người tự viết test. Xem [kết quả](../survey/results-2026-12-18.md).
+Trong khảo sát tháng 12/2026 của chúng tôi, 32 trong 50 sinh viên có dùng code do AI viết cho biết họ thường kiểm tra bằng test do trợ lý viết, và 7 người tự viết test. Xem [kết quả](../survey/results-2026-12-18.md).
 
 ---
 

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Checking AI-written research code"
+type: dataset
+authors:
+  - family-names: Nguyen
+    given-names: Tra
+    affiliation: "Institute for Digital Technology and Economy (BKFintech), Hanoi University of Science and Technology"
+repository-code: "https://github.com/ngmtea/checking-ai-research-code"
+license: CC-BY-4.0
+version: "0.1"
+date-released: 2026-12-18
+keywords:
+  - research software
+  - software testing
+  - AI-assisted coding
+  - teaching

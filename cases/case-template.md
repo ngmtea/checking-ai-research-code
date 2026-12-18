@@ -16,7 +16,7 @@ Copy this file, name it `YYYY-NNN-short-title.md` and fill in every field. Write
 ## 2. What was asked
 
 - Task given to the assistant, in one or two sentences:
-- Prompt or instructions (paste them if the author agrees, otherwise summarise):
+- Prompt or instructions (paste them if the author agrees, otherwise summarize):
 - Tool, model and version:
 - Date:
 - How the assistant was used: chat / completion in the editor / agent that edits files and runs commands

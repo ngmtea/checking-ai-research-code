@@ -25,7 +25,7 @@ This is a draft and has not been tested. We will test it in our own group and wi
 - The output looks plausible.
 - The assistant says that the code is correct.
 
-In our survey of December 2026, 32 of the 50 students who use AI-written code said they check it with tests that an assistant wrote, and 7 said they write tests themselves. See [the results](../survey/results-2026-12-18.md).
+In our survey of December 2026, 32 of the 50 students who use AI-written code said they usually check it with tests that an assistant wrote, and 7 said they write tests themselves. See [the results](../survey/results-2026-12-18.md).
 
 ---
 

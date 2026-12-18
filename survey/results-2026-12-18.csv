@@ -4,12 +4,12 @@ Key indicators,AI wrote or edited at least half of recent code,40,9,5,26
 Key indicators,Uses code written by AI (base for the next four rows),50,9,10,31
 Key indicators,... checks it with tests that the AI wrote,32,6,6,20
 Key indicators,... writes own tests or compares with an independent result,18,2,4,12
-Key indicators,... does neither of these two,32,7,6,19
+Key indicators,... neither own tests nor an independent comparison,32,7,6,19
 Key indicators,... usually uses it without further checks,6,1,1,4
 Key indicators,Found wrong results at least once in code that ran and looked correct,41,7,9,25
 Key indicators,Someone else always looks at the code before results are used,13,2,3,8
 Key indicators,Someone else rarely or never looks at the code,17,5,2,10
-Key indicators,Described one incident in free text (question 5),17,3,2,12
+Key indicators,Answered question 5 (free text),17,3,2,12
 Question 1. AI tools used in the last four weeks,Claude,37,5,7,25
 Question 1. AI tools used in the last four weeks,ChatGPT,28,5,8,15
 Question 1. AI tools used in the last four weeks,Gemini,27,3,5,19
